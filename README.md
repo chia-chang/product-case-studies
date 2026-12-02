@@ -14,6 +14,7 @@ Each case study includes:
 | InfosecDecompress Podcast | 0→1 content product | Co‑creator, Product & Analytics | Mandarin security beginners, orgs using episodes for training | Top 1.5% global ranking, 78% engagement rate, Instagram‑driven growth |
 | COVID Analytics Automation | Internal data product | Data Scientist, analytics product lead | Epidemiologists, ops, leadership, public dashboards | 3–4h → 15min reports, 100K+ daily users, single source of truth |
 | Scratch Jr Course | Edtech curriculum (in progress) | Curriculum & Product | Kids 5–7, parents, instructors | Concept‑based syllabus, motivation system, parent tools for online version |
+| Peeko | 0→1 AI web app | Product architecture & system integration | Beginners building with AI, anyone reading a GitHub page | Idea → live site in 3 days, $0 budget, Honorable Mention at bootcamp showcase |
 
 
 
@@ -73,6 +74,24 @@ Starting from a successful in‑person Scratch Jr course for 5–7 year‑olds, 
 
 **Read more:**   
 Product case study: [scratchjr-course-product.md](./scratchjr-course-product.md)  
+
+
+
+## 4. Peeko (0 to 1 AI product)
+
+Bilingual web app that helps people who can't code find GitHub projects to build from, built by a 6‑person bootcamp team on a $0 budget and awarded an Honorable Mention at the final showcase.
+
+I proposed the direction and owned product architecture and system integration, turning an underserved need ("someone has probably built this already, but I can't read GitHub") into a simple flow: find a project, read it in plain language, and build from it with an AI tool.
+
+**From a product perspective:**
+- User selection: compared three possible users against what public GitHub data can honestly say, and focused on beginners  
+- MVP and prioritization: one input box, both languages, and a $0 stack with automatic fallback so the demo never goes blank  
+- Trust: replaced AI‑guessed difficulty with fixed, explainable rules and an honest "can't tell"  
+- Data diagnosis: traced weak search results to recall rather than ranking before changing any metric  
+- Team process: written rules, reviews, and automatic checks so a team mostly new to web development could ship safely  
+
+**Read more:**   
+Product case study: [peeko-product.md](./peeko-product.md)  
 
 
 
