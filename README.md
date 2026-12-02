@@ -31,8 +31,11 @@ I built the very first version myself (architecture, front end, back end, and AP
 - Data diagnosis: traced weak search results to recall rather than ranking before changing any metric  
 - Team process: written rules, reviews, and automatic checks so a team mostly new to web development could ship safely  
 
-**Read more:**   
-Product case study: [peeko-product.md](./peeko-product.md)  
+**Read more:**
+- Product case study: [peeko-product.md](./peeko-product.md)  
+- Live demo: [peeko-portfolio.vercel.app](https://peeko-portfolio.vercel.app)  
+
+Code lives in a private team repository and is available on request.
 
 
 

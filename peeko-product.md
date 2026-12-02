@@ -12,6 +12,8 @@ Peeko helps people who can't code find projects on GitHub that already do most o
 
 **Why this matters for PM:** 0-to-1 product work under real constraints (three weeks, zero budget, a team new to web development), with decisions grounded in what the data could honestly support rather than what looked most impressive.
 
+**Live demo:** [peeko-portfolio.vercel.app](https://peeko-portfolio.vercel.app) (demo mode with sample ideas, no sign-up needed)
+
 **Key metrics**
 
 | Metric | Value | Note |
@@ -192,6 +194,9 @@ User's idea → GitHub search → fixed rules (difficulty, licence, folders) →
 - Use fixed, explainable rules wherever a beginner needs to trust the answer (difficulty, licence, folder map), and use AI only to explain
 - Keep a demo mode that works with no keys at all, so the site never goes blank during a demo
 - Keep Traditional Chinese and English in sync, including AI answers
+
+**Live demo and code:**  
+Try the [live demo](https://peeko-portfolio.vercel.app). The code lives in a private team repository and is available on request.
 
 
 
