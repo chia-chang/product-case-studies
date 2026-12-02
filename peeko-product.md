@@ -2,8 +2,9 @@
 
 Peeko helps people who can't code find projects on GitHub that already do most of what they want, understand them in plain language, and build from them with an AI tool, without having to read code first.
 
-**Role:** Product architecture and system integration (6-person team in a Taiwanese AI bootcamp).
-  - Proposed the direction, defined the target user, and set the scope
+**Role:** Built the first version, then led integration and product scope (6-person team in an AI bootcamp).
+  - Built the very first version myself, including the architecture, front end, back end, and API integration
+  - As the team grew, integrated everyone's work and defined what should and should not be in the product
   - Tested every version as a user and turned what I found into product decisions
   - Wrote the working rules that let a team mostly new to web development ship through AI coding tools without breaking the site
 
@@ -59,10 +60,10 @@ Most of our team had never built a website when we started. Building Peeko, we l
 
 ## 3. My Role and Approach
 
-I owned the product architecture and system integration: deciding what Peeko should be, how its parts fit together, and how six people could change it safely. AI wrote the code. The product decisions below were mine unless marked otherwise.
+I built the very first version of Peeko myself, including the architecture, front end, back end, and API integration, using AI coding tools. As the team joined, I moved into integration: bringing everyone's work together and defining what should and should not be included in the product. The product decisions below were mine unless marked otherwise.
 
 **Where the idea started:**
-I began from my own seat. As someone building a portfolio, I wanted to know which projects on GitHub could add value to mine. Then I switched seats: as a recruiter or hiring manager, what could a candidate's GitHub tell me? That gave us three possible users:
+I began from my own seat: I wanted to know which projects on GitHub I could build on instead of starting from scratch. Then I switched seats: as a recruiter or hiring manager, what could a candidate's GitHub tell me? That gave us three possible users:
 - Beginners looking for something to build on
 - People trying to understand one specific project
 - Recruiters reading a developer's profile
@@ -100,8 +101,6 @@ Peeko works in three steps: **Find, Read, Build.**
 **Prioritizing the MVP scope:**
 
 ![Peeko MoSCoW](./media/Peeko/Peeko-moscow.png)
-
-For the first release, one input box that turns an idea into matching projects, plain-language explanations, both languages, and a $0 stack that never goes blank were **must-have**. The difficulty light, filters, the starter prompt and the glossary were **should-have**, while the project diagram, PDF export and licence lights were **could-have**. Accounts, a single overall score, paid services, and judging developers from their public GitHub were explicitly **won't have**.
 
 **Learning from the first version:**
 The first live version searched GitHub for an idea and listed matches. Testing it as a beginner, the results were often unhelpful. That shaped the next version:

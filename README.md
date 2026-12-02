@@ -14,7 +14,7 @@ Each case study includes:
 | InfosecDecompress Podcast | 0→1 content product | Co‑creator, Product & Analytics | Mandarin security beginners, orgs using episodes for training | Top 1.5% global ranking, 78% engagement rate, Instagram‑driven growth |
 | COVID Analytics Automation | Internal data product | Data Scientist, analytics product lead | Epidemiologists, ops, leadership, public dashboards | 3–4h → 15min reports, 100K+ daily users, single source of truth |
 | Scratch Jr Course | Edtech curriculum (in progress) | Curriculum & Product | Kids 5–7, parents, instructors | Concept‑based syllabus, motivation system, parent tools for online version |
-| Peeko | 0→1 AI web app | Product architecture & system integration | Beginners building with AI, anyone reading a GitHub page | Idea → live site in 3 days, $0 budget, Honorable Mention at bootcamp showcase |
+| Peeko | 0→1 AI web app | First build, integration & product scope | Beginners building with AI, anyone reading a GitHub page | Idea → live site in 3 days, $0 budget, Honorable Mention at bootcamp showcase |
 
 
 
@@ -81,7 +81,7 @@ Product case study: [scratchjr-course-product.md](./scratchjr-course-product.md)
 
 Bilingual web app that helps people who can't code find GitHub projects to build from, built by a 6‑person bootcamp team on a $0 budget and awarded an Honorable Mention at the final showcase.
 
-I proposed the direction and owned product architecture and system integration, turning an underserved need ("someone has probably built this already, but I can't read GitHub") into a simple flow: find a project, read it in plain language, and build from it with an AI tool.
+I built the very first version myself (architecture, front end, back end, and API integration), then led integration and defined what should and should not be in the product, turning an underserved need ("someone has probably built this already, but I can't read GitHub") into a simple flow: find a project, read it in plain language, and build from it with an AI tool.
 
 **From a product perspective:**
 - User selection: compared three possible users against what public GitHub data can honestly say, and focused on beginners  
