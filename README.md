@@ -11,16 +11,16 @@ Each case study includes:
 
 | Project | Type | My role | Key users | Highlights |
 |--------|------|---------|----------|-----------|
-| Peeko | 0→1 AI web app | First build, integration & product scope | Beginners building with AI, anyone reading a GitHub page | Idea → live site in 3 days, $0 budget, Honorable Mention at bootcamp showcase |
+| Peeko | 0→1 AI web app | First build, integration & product scope | Beginners building with AI, anyone reading a GitHub page | Idea → live site in 3 days, $0 budget |
 | InfosecDecompress Podcast | 0→1 content product | Co‑creator, Product & Analytics | Mandarin security beginners, orgs using episodes for training | Top 1.5% global ranking, 78% engagement rate, Instagram‑driven growth |
 | COVID Analytics Automation | Internal data product | Data Scientist, analytics product lead | Epidemiologists, ops, leadership, public dashboards | 3–4h → 15min reports, 100K+ daily users, single source of truth |
-| Scratch Jr Course | Edtech curriculum (in progress) | Curriculum & Product | Kids 5–7, parents, instructors | Concept‑based syllabus, motivation system, parent tools for online version |
+| Scratch Jr Course | Edtech curriculum | Curriculum & Product | Kids 5–7, parents, instructors | Concept‑based syllabus, motivation system, parent tools for online version |
 
 
 
 ## 1. Peeko (0 to 1 AI product)
 
-Bilingual web app that helps people who can't code find GitHub projects to build from, built by a 6‑person bootcamp team on a $0 budget and awarded an Honorable Mention at the final showcase.
+Bilingual web app that helps people who can't code find GitHub projects to build from, built by a 6‑person bootcamp team on a $0 budget.
 
 I built the very first version myself (architecture, front end, back end, and API integration), then led integration and defined what should and should not be in the product, turning an underserved need ("someone has probably built this already, but I can't read GitHub") into a simple flow: find a project, read it in plain language, and build from it with an AI tool.
 
@@ -33,7 +33,7 @@ I built the very first version myself (architecture, front end, back end, and AP
 
 **Read more:**
 - Product case study: [peeko-product.md](./peeko-product.md)  
-- Live demo: [peeko-portfolio.vercel.app](https://peeko-portfolio.vercel.app)  
+- Try Peeko: [peeko-portfolio.vercel.app](https://peeko-portfolio.vercel.app)  
 
 Code lives in a private team repository and is available on request.
 
@@ -81,7 +81,7 @@ During the pandemic, I owned analytics product design and implementation for an 
 
 
 
-## 4. Scratch Jr Programming Course (in progress)
+## 4. Scratch Jr Programming Course
 
 Mandarin programming course for kids, turning a validated classroom class into a structured online curriculum.
 
