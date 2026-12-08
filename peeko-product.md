@@ -21,7 +21,6 @@ Peeko helps people who can't code find projects on GitHub that already do most o
 | Timeline | Idea Nov 12 → live site Nov 14 → showcase Nov 30, 2026 | First live version in under 3 days |
 | Team | 6 people | Most of us new to web development |
 | Budget | $0 | Free tiers only (Gemini, Groq, GitHub API, Vercel) |
-| Recognition | Honorable Mention | Bootcamp final showcase, Nov 30, 2026 |
 
 ---
 
@@ -165,9 +164,7 @@ With six people changing the same site through AI coding tools, the main risk wa
 ## 9. Outcomes and What I'd Do Next
 
 **Outcomes:**
-- **Honorable Mention** at the bootcamp's final showcase (Nov 30, 2026)
-- Submitted to the OpenLab competition; result pending
-- Shipped a working bilingual site on a $0 budget, from idea to first live version in under three days
+Shipped a working bilingual site on a $0 budget, from idea to first live version in under 2 weeks.
 
 **Biggest gap:**
 We shipped without formal user testing. Every version was tested by us acting as beginners, which is not the same as watching a real beginner use it.
@@ -196,7 +193,8 @@ User's idea → GitHub search → fixed rules (difficulty, licence, folders) →
 - Keep Traditional Chinese and English in sync, including AI answers
 
 **Live demo and code:**  
-Try the [live demo](https://peeko-portfolio.vercel.app). The code lives in a private team repository and is available on request.
+[Try Peeko](https://peeko-ai.vercel.app). The code lives in a private team repository and is available on request.
+[Live demo](https://www.youtube.com/watch?v=fJSsmZ5c-mg)
 
 
 
