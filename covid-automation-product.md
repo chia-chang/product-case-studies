@@ -1,4 +1,4 @@
-# COVID Analytics Automation: A Data Scientist’s Product Thinking
+# COVID Analytics Automation: Building a Data Product
 
 **Role:** Data Scientist at IBM. Owned analytics product design and implementation, working between epidemiologists and a data engineering team to turn manual reporting workflows into an automated system.
 
@@ -16,7 +16,7 @@
 
 | Metric | Result | What it shows |
 |--------|--------|---------------|
-| Report prep time | 3–4 hours → 15 minutes per run | 80%+ reduction in manual effort |
+| Report prep time | 3–4 hours → 15 minutes per run | 90%+ reduction in manual effort |
 | Daily users | 100K+ across internal teams, partners, and public dashboards | Broad adoption of the data product |
 | Consistency | Single set of standardized metrics used across teams | Fewer conflicting numbers and reconciliation loops |
 | Reliability signals | Users filed tickets quickly when the pipeline failed; other teams requested access | High dependence and pull from the organization |
@@ -92,7 +92,7 @@ I owned the analytics product design and implementation for this project, acting
 
 - Brought requirements from Mayor’s office, usually driven by weekly press briefings
 - I worked with them to discuss needs, prioritize features, and propose technical solutions
-- Often identified manual processes in their workflow and suggested automation opportunities (which became the core of the 80% time reduction)
+- Often identified manual processes in their workflow and suggested automation opportunities (which became the core of the 90%+ time reduction)
 
 **Data Engineering Team (5 engineers, coordinated by an IBM lead):**
 
