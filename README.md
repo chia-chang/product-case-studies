@@ -33,7 +33,7 @@ I built the very first version myself (architecture, front end, back end, and AP
 
 **Read more:**
 - Product case study: [peeko-product.md](./peeko-product.md)  
-- Try Peeko: [peeko-portfolio.vercel.app](https://peeko-portfolio.vercel.app)  
+- Try Peeko: [peeko-ai.vercel.app](https://peeko-ai.vercel.app)  
 
 Code lives in a private team repository and is available on request.
 
