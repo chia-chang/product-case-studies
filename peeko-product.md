@@ -12,7 +12,7 @@ Peeko helps people who can't code find projects on GitHub that already do most o
 
 **Why this matters for PM:** 0-to-1 product work under real constraints (three weeks, zero budget, a team new to web development), with decisions grounded in what the data could honestly support rather than what looked most impressive.
 
-**Live demo:** [peeko-portfolio.vercel.app](https://peeko-portfolio.vercel.app) (demo mode with sample ideas, no sign-up needed)
+**Try Peeko:** [peeko-ai.vercel.app](https://peeko-ai.vercel.app) (demo mode with sample ideas, no sign-up needed)
 
 **Key metrics**
 
