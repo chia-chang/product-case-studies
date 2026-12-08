@@ -40,7 +40,7 @@ Help young children build confidence with programming concepts through stories, 
 ## 3. Goals and Success Metrics
 
 ### Planned success metrics (for the online pilot)
-Because the online version is still in progress, goals focus on learning experience rather than revenue:   
+Goals focus on learning experience rather than revenue:   
 -	**Kids**: Understand and reuse concepts like sequence, conditions, and loops, not just follow step‑by‑step instructions.   
 -	**Parents**: Quickly see what each unit teaches and know how to review or practice with their child.   
 
@@ -143,7 +143,7 @@ For parents, I designed lightweight but concrete artifacts:
 -	A simple progress tracker that parents can print or keep digitally to mark completed lessons and badges.   
 The goal is to make the course feel structured and purposeful rather than “random YouTube videos about coding”.
 
-## 9. Moving Toward an Online Curriculum (In Progress)
+## 9. Moving Toward an Online Curriculum
 The current plan for the online version is:   
 -	Break the in‑person 16‑session course into shorter, focused video lessons.    
 -	Package each lesson with:   
@@ -152,7 +152,7 @@ The current plan for the online version is:
   -	Parent notes and suggested questions to ask their child.   
 -	Keep the motivation system printable or digital so families can run it without extra tools.   
 
-This is still in progress; the work so far focuses on curriculum architecture, concept mapping, and the reward system rather than full production of all videos.
+My part (curriculum architecture, concept mapping, and the reward system) is complete, video production is handled separately.
 
 ### Prioritizing the online pilot
 
