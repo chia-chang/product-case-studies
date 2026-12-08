@@ -11,10 +11,10 @@ Each case study includes:
 
 | Project | Type | My role | Key users | Highlights |
 |--------|------|---------|----------|-----------|
-| Peeko | 0→1 AI web app | First build, integration & product scope | Beginners building with AI, anyone reading a GitHub page | Idea → live site in 3 days, $0 budget |
-| InfosecDecompress Podcast | 0→1 content product | Co‑creator, Product & Analytics | Mandarin security beginners, orgs using episodes for training | Top 1.5% global ranking, 78% engagement rate, Instagram‑driven growth |
-| COVID Analytics Automation | Internal data product | Data Scientist, analytics product lead | Epidemiologists, ops, leadership, public dashboards | 3–4h → 15min reports, 100K+ daily users, single source of truth |
-| Scratch Jr Course | Edtech curriculum | Curriculum & Product | Kids 5–7, parents, instructors | Concept‑based syllabus, motivation system, parent tools for online version |
+| Peeko → [Full write-up](https://chia-chang.github.io/#/peeko) | 0→1 AI web app | First build, integration & product scope | Beginners building with AI, anyone reading a GitHub page | Idea → live site in 3 days, $0 budget |
+| COVID Analytics Automation → [Full write-up](https://chia-chang.github.io/#/covidp) | Internal data product | Data Scientist, analytics product lead | Epidemiologists, ops, leadership, public dashboards | 3–4h → 15min reports, 100K+ daily users, single source of truth |
+| InfosecDecompress Podcast → [Full write-up](https://chia-chang.github.io/#/pod) | 0→1 content product | Co‑creator, Product & Analytics | Mandarin security beginners, orgs using episodes for training | Top 1.5% global ranking, 78% engagement rate, Instagram‑driven growth |
+| Scratch Jr Course → [Full write-up](https://chia-chang.github.io/#/scratch) | Edtech curriculum | Curriculum & Product | Kids 5–7, parents, instructors | Concept‑based syllabus, motivation system, parent tools for online version |
 
 
 
@@ -37,9 +37,26 @@ I built the very first version myself (architecture, front end, back end, and AP
 
 Code lives in a private team repository and is available on request.
 
+## 2. COVID Analytics Automation
+
+End‑to‑end COVID data product for internal decision makers, partners, and public dashboards.
+
+During the pandemic, I owned analytics product design and implementation for an automated reporting system that replaced manual spreadsheet work with a reliable data product teams used every day.
+
+**From a product perspective:**
+- Problem framing: from “automate reports” to “design a reporting experience that is fast, consistent, and scalable”  
+- User research: shadowed epidemiologists, talked to operations staff, understood public and partner needs  
+- MVP and prioritization: scoped the first version around core metrics and three key data sources, then iterated  
+- Stakeholder management: aligned operations, engineering, executives, and public health experts  
+- Impact: cut report time from 3–4 hours to about 15 minutes and supported 100K+ daily users  
+
+**Read more:**
+- Product case study: [covid-automation-product.md](./covid-automation-product.md)  
+- Technical implementation: [github.com/chia-chang/covid-analytics-automation](https://github.com/chia-chang/covid-analytics-automation)  
 
 
-## 2. InfosecDecompress Podcast (0 to 1 product)
+
+## 3. InfosecDecompress Podcast (0 to 1 product)
 
 Mandarin cybersecurity education product from idea to a top 1.5% global ranking, later selected by Taiwan Academia Sinica for internal training.
 
@@ -62,22 +79,7 @@ Code and infrastructure live in a shared [GitHub organization](https://github.co
 
 
 
-## 3. COVID Analytics Automation
 
-End‑to‑end COVID data product for internal decision makers, partners, and public dashboards.
-
-During the pandemic, I owned analytics product design and implementation for an automated reporting system that replaced manual spreadsheet work with a reliable data product teams used every day.
-
-**From a product perspective:**
-- Problem framing: from “automate reports” to “design a reporting experience that is fast, consistent, and scalable”  
-- User research: shadowed epidemiologists, talked to operations staff, understood public and partner needs  
-- MVP and prioritization: scoped the first version around core metrics and three key data sources, then iterated  
-- Stakeholder management: aligned operations, engineering, executives, and public health experts  
-- Impact: cut report time from 3–4 hours to about 15 minutes and supported 100K+ daily users  
-
-**Read more:**
-- Product case study: [covid-automation-product.md](./covid-automation-product.md)  
-- Technical implementation: [github.com/chia-chang/covid-analytics-automation](https://github.com/chia-chang/covid-analytics-automation)  
 
 
 
