@@ -186,6 +186,9 @@ Before committing to this plan, we compared several solution shapes (manual temp
 
 ## 7. Delivery and Iteration
 
+![How the COVID reporting evolved, 2020 to respiratory viruses](./media/COVID/COVID-timeline.png)
+<sub>Illustrative sketches. The original dashboards have since been retired.</sub>
+
 We delivered the project in short cycles and treated each release as a chance to learn.
 
 **The working cadence looked like this:**
